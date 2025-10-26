@@ -1,21 +1,21 @@
-
- {
+{
     "version": "0.2.0",
     "configurations": [
         {
             "name": "Depurar Proyecto Matriz",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/main.exe",
+            "program": "A:\\2-3-4semestre\\Estructura\\9MatrizTemplate\\controlador\\main.exe",
             "args": [],
             "stopAtEntry": false,
-            "cwd": "${workspaceFolder}",
+            "cwd": "A:\\2-3-4semestre\\Estructura\\9MatrizTemplate\\controlador",
             "environment": [],
             "externalConsole": true,
             "MIMode": "gdb",
-            "miDebuggerPath": "C:\\winlibs\\mingw64\\bin\\g++.exe",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
             "preLaunchTask": "Compilar Proyecto Matriz"
         }
     ]
 }
+
 

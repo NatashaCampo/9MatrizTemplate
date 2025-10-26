@@ -8,7 +8,7 @@
                 "${workspaceFolder}/Modelo"
             ],
             "defines": [],
-            "compilerPath": "C:\\winlibs\\mingw64\\bin\\g++.exe",
+            "compilerPath": "C:\\mingw64\\bin\\g++.exe",
             "cStandard": "c11",
             "cppStandard": "c++17",
             "intelliSenseMode": "windows-gcc-x64"
