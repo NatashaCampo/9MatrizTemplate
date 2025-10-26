@@ -1,4 +1,5 @@
-{
+
+ {
     "version": "0.2.0",
     "configurations": [
         {
@@ -12,8 +13,9 @@
             "environment": [],
             "externalConsole": true,
             "MIMode": "gdb",
-            "miDebuggerPath": "C:/mingw64/bin/gdb.exe",
+            "miDebuggerPath": "C:\\winlibs\\mingw64\\bin\\g++.exe",
             "preLaunchTask": "Compilar Proyecto Matriz"
         }
     ]
 }
+
